@@ -160,7 +160,7 @@ if %ERRORLEVEL% neq 0 goto onError
 
 Rem Qt config file for correct deployment
 echo "* copy qt.conf."
-start "copy qt.conf" /D "%MY_COLLECT_PATH%/" /B /wait cp -af "%MY_REPO%/admin/win/nsi/qt.conf" "%MY_COLLECT_PATH%/"
+start "copy qt.conf" /D "%MY_COLLECT_PATH%/" /B /wait cp -af "%MY_REPO%/admin/win/msi/qt.conf" "%MY_COLLECT_PATH%/"
 if %ERRORLEVEL% neq 0 goto onError
 
 Rem OpenSSL's libcrypto: Be future-proof! ;)
